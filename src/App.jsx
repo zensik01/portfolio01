@@ -28,6 +28,12 @@ const services = [
     title: 'Meta Ads',
     description: 'Create and manage targeted advertising campaigns on Meta platforms.',
   },
+  {
+    number: '05',
+    icon: 'gmd',
+    title: 'GMD',
+    description: 'Plan and support professional GMD digital marketing services for brand growth.',
+  },
 ]
 
 const skillGroups = [
@@ -36,6 +42,7 @@ const skillGroups = [
     skills: [
       'AI-powered marketing with ChatGPT and modern AI tools',
       'Zensik AI Digital Marketing Services/Agency',
+      'GMD',
       'Social Media Ads',
       'Social media management for Facebook, Instagram, and YouTube',
       'Meta and Google Ads, audience targeting, campaigns, and lead forms',
@@ -209,6 +216,13 @@ function Icon({ name, className = '' }) {
       <>
         <rect x="3" y="3" width="18" height="18" rx="2" />
         <path d="M3 9h18M9 3v18M9 15h12" />
+      </>
+    ),
+    gmd: (
+      <>
+        <circle cx="12" cy="12" r="9" />
+        <path d="M7.5 16V8h3.7c2.2 0 3.8 1.4 3.8 3.4 0 1.9-1.4 3.3-3.5 3.3H9.2" />
+        <path d="M14.8 14.7l2.2-4.7 2.2 4.7M15.4 13.4h3" />
       </>
     ),
   }
@@ -636,6 +650,7 @@ function App() {
                     {group.skills.map((skill) => {
                       let iconName = 'office'
                       if (/AI|ChatGPT|Zensik/i.test(skill)) iconName = /Zensik/i.test(skill) ? 'agency' : 'ai'
+                      if (/GMD/i.test(skill)) iconName = 'gmd'
                       if (/social|Meta|Ads|Google/i.test(skill)) iconName = 'ads'
                       if (/Facebook|Instagram|YouTube|Social media/i.test(skill)) iconName = 'social'
                       if (/Canva|design/i.test(skill)) iconName = 'content'
