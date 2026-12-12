@@ -3605,33 +3605,33 @@ body {
 }
 
 .focus-mission--1 {
-  animation: mission-card-first 8.4s linear infinite;
+  animation: mission-card-first 6s linear infinite;
 }
 
 .focus-mission--2 {
-  animation: mission-card-second 8.4s linear infinite;
+  animation: mission-card-second 6s linear infinite;
 }
 
 .focus-mission--3 {
-  animation: mission-card-third 8.4s linear infinite;
+  animation: mission-card-third 6s linear infinite;
 }
 
 .focus-mission--1 .mission-status i {
-  animation: mission-indicator-first 8.4s linear infinite;
+  animation: mission-indicator-first 6s linear infinite;
 }
 
 .focus-mission--2 .mission-status i {
-  animation: mission-indicator-second 8.4s linear infinite;
+  animation: mission-indicator-second 6s linear infinite;
 }
 
 .focus-mission--3 .mission-status i {
-  animation: mission-indicator-third 8.4s linear infinite;
+  animation: mission-indicator-third 6s linear infinite;
 }
 
 .dart {
   opacity: 1;
   filter: drop-shadow(0 0 7px rgb(255 215 106 / 52%)) drop-shadow(7px 11px 5px rgb(0 0 0 / 64%));
-  animation-duration: 9.6s;
+  animation-duration: 6s;
   animation-timing-function: cubic-bezier(.18, .78, .22, 1);
   animation-iteration-count: infinite;
   animation-fill-mode: both;
@@ -4162,7 +4162,7 @@ textarea:focus-visible {
 .dart--two,
 .dart--three {
   opacity: 0;
-  animation-duration: 8.4s;
+  animation-duration: 6s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   animation-fill-mode: both;
@@ -4186,7 +4186,7 @@ textarea:focus-visible {
 .dart--one .dart-trail,
 .dart--two .dart-trail,
 .dart--three .dart-trail {
-  animation-duration: 8.4s;
+  animation-duration: 6s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   animation-fill-mode: both;
