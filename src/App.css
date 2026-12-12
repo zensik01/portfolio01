@@ -3335,6 +3335,43 @@ body {
   color: #f5f5f5;
 }
 
+.brand-name {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.hero-copy h1,
+.section-heading h2,
+.about-copy h2,
+.contact-copy h2,
+.focus-copy h2,
+.service-card h3,
+.skills-card h3,
+.education-card h3,
+.project-card h3,
+.process-step h3 {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+
+.hero-copy h1 span,
+.about-copy h2 span,
+.contact-copy h2 span,
+.focus-copy h2 span,
+.section-heading h2 span {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+.brand-mark {
+  width: 54px;
+  height: 54px;
+}
+
 .brand-caption,
 .eyebrow,
 .eyebrow--dark,
