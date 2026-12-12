@@ -1,11 +1,11 @@
 .portfolio {
-  --portfolio-ink: #17231f;
-  --portfolio-muted: #63716b;
-  --portfolio-paper: #f7f8f5;
+  --portfolio-ink: #081426;
+  --portfolio-muted: #5f6470;
+  --portfolio-paper: #fbfaf5;
   --portfolio-white: #fff;
-  --portfolio-accent: #1b6d59;
-  --portfolio-accent-dark: #145442;
-  --portfolio-line: #e3e8e2;
+  --portfolio-accent: #e5a91d;
+  --portfolio-accent-dark: #ad7210;
+  --portfolio-line: #ead9a8;
   color: var(--portfolio-ink);
   background: var(--portfolio-paper);
   font-family: 'DM Sans', sans-serif;
@@ -35,7 +35,7 @@
 .portfolio button:focus-visible,
 .portfolio input:focus-visible,
 .portfolio textarea:focus-visible {
-  outline: 3px solid #6dbda5;
+  outline: 3px solid #f2c95c;
   outline-offset: 3px;
 }
 
@@ -44,7 +44,7 @@
   z-index: 10;
   top: 0;
   border-bottom: 1px solid rgb(23 35 31 / 8%);
-  background: rgb(247 248 245 / 92%);
+  background: rgb(251 250 245 / 92%);
   backdrop-filter: blur(16px);
 }
 
@@ -113,7 +113,7 @@
   align-items: center;
   gap: 8px;
   padding: 0 15px;
-  border: 1px solid #d5e0d9;
+  border: 1px solid #ead9a8;
   border-radius: 7px;
   color: var(--portfolio-accent-dark);
   background: white;
@@ -335,7 +335,7 @@
   margin-left: auto;
   border-radius: 50%;
   color: var(--portfolio-accent);
-  background: #edf4ef;
+  background: #fff5cf;
 }
 
 .portfolio-orbit {
@@ -439,10 +439,10 @@
   width: 34px;
   height: 34px;
   padding: 7px;
-  border: 1px solid #dde7df;
+  border: 1px solid #ead9a8;
   border-radius: 50%;
   color: var(--portfolio-accent);
-  background: #f4f8f4;
+  background: #fff8df;
 }
 
 .portfolio-card-top .portfolio-arrow,
@@ -454,10 +454,10 @@
   width: 34px;
   height: 34px;
   padding: 7px;
-  border: 1px solid #dde7df;
+  border: 1px solid #ead9a8;
   border-radius: 50%;
   color: var(--portfolio-accent);
-  background: #f4f8f4;
+  background: #fff8df;
 }
 
 .portfolio-service-card h3,
@@ -545,10 +545,10 @@
   display: inline-flex;
   align-items: center;
   padding: 8px 11px;
-  border: 1px solid #e0e9e1;
+  border: 1px solid #ead9a8;
   border-radius: 5px;
-  color: #456156;
-  background: #f4f8f4;
+  color: #7b5710;
+  background: #fff8df;
   font-size: 10px;
 }
 
