@@ -1234,10 +1234,25 @@ main section[id] {
 
 .skills-card li {
   position: relative;
-  padding-left: 19px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding-left: 0;
   color: #b9ae9d;
   font-size: 12px;
   line-height: 1.8;
+}
+
+.skills-card li::before {
+  display: none;
+}
+
+.skill-list-icon {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  color: #d99b24;
+  flex: 0 0 auto;
 }
 
 .skills-card li::before {

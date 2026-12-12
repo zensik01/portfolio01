@@ -35,6 +35,8 @@ const skillGroups = [
     title: 'AI and Digital Marketing',
     skills: [
       'AI-powered marketing with ChatGPT and modern AI tools',
+      'Zensik AI Digital Marketing Services/Agency',
+      'Social Media Ads',
       'Social media management for Facebook, Instagram, and YouTube',
       'Meta and Google Ads, audience targeting, campaigns, and lead forms',
       'Canva design for posts, graphics, banners, and reels',
@@ -189,6 +191,24 @@ function Icon({ name, className = '' }) {
         <circle cx="12" cy="12" r="5" />
         <circle cx="12" cy="12" r="1" />
         <path d="m15.5 8.5 5-5" />
+      </>
+    ),
+    ai: (
+      <>
+        <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z" />
+        <path d="M19 15v5M16.5 17.5h5" />
+      </>
+    ),
+    agency: (
+      <>
+        <circle cx="12" cy="12" r="9" />
+        <path d="M8 16V8l4 5 4-5v8" />
+      </>
+    ),
+    office: (
+      <>
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <path d="M3 9h18M9 3v18M9 15h12" />
       </>
     ),
   }
@@ -613,7 +633,20 @@ function App() {
                 <article className="skills-card" key={group.title}>
                   <h3>{group.title}</h3>
                   <ul>
-                    {group.skills.map((skill) => <li key={skill}>{skill}</li>)}
+                    {group.skills.map((skill) => {
+                      let iconName = 'office'
+                      if (/AI|ChatGPT|Zensik/i.test(skill)) iconName = /Zensik/i.test(skill) ? 'agency' : 'ai'
+                      if (/social|Meta|Ads|Google/i.test(skill)) iconName = 'ads'
+                      if (/Facebook|Instagram|YouTube|Social media/i.test(skill)) iconName = 'social'
+                      if (/Canva|design/i.test(skill)) iconName = 'content'
+                      if (/SEO|content creation/i.test(skill)) iconName = 'search'
+                      return (
+                        <li key={skill}>
+                          <Icon name={iconName} className="skill-list-icon" />
+                          <span>{skill}</span>
+                        </li>
+                      )
+                    })}
                   </ul>
                 </article>
               ))}
