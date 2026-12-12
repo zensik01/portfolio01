@@ -30,18 +30,12 @@ const services = [
   },
   {
     number: '05',
-    icon: 'agency',
-    title: 'Zensik AI Digital Marketing Services/Agency',
-    description: 'Plan and deliver AI-powered digital marketing services for brand growth.',
+    icon: 'social',
+    title: 'Social Media Management',
+    description: 'Manage Facebook, Instagram, and YouTube pages with consistent posts, reels, and audience engagement.',
   },
   {
     number: '06',
-    icon: 'social',
-    title: 'Social Media Ads',
-    description: 'Create and manage Facebook and Instagram ad campaigns for reach and leads.',
-  },
-  {
-    number: '07',
     icon: 'gmb',
     title: 'Google Business Profile (GMB)',
     description: 'Set up and optimize your Google Business Profile for local visibility and reviews.',
