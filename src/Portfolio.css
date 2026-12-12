@@ -450,6 +450,16 @@
   color: var(--portfolio-accent);
 }
 
+.portfolio-project-top .portfolio-skill-icon {
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border: 1px solid #dde7df;
+  border-radius: 50%;
+  color: var(--portfolio-accent);
+  background: #f4f8f4;
+}
+
 .portfolio-service-card h3,
 .portfolio-project-card h3 {
   margin: 29px 0 10px;

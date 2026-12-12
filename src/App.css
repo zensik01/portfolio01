@@ -1342,6 +1342,22 @@ main section[id] {
   transition: background .2s ease;
 }
 
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.project-card-icon {
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border: 1px solid rgb(217 155 36 / 24%);
+  border-radius: 50%;
+  color: #d99b24;
+  background: rgb(217 155 36 / 6%);
+}
+
 .project-card:hover {
   background: rgb(201 138 26 / 5%);
 }

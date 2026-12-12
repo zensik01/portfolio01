@@ -90,24 +90,35 @@ const projects = [
     title: 'Facebook and Instagram Page Management',
     description: 'Set up brand pages, schedule posts and reels, build organic presence, and support audience engagement.',
     tags: 'Social Media · Content Scheduling',
+    icon: 'social',
   },
   {
     number: '02',
     title: 'Meta Ads Campaigns',
     description: 'Set up Facebook and Instagram campaigns with custom audience targeting, paid ads, and lead generation forms.',
     tags: 'Meta Ads · Audience Targeting',
+    icon: 'ads',
   },
   {
     number: '03',
     title: 'Canva Design',
     description: 'Create social media posts, banners, clothing presentations, and visual creatives for digital platforms.',
     tags: 'Canva · Visual Design',
+    icon: 'content',
   },
   {
     number: '04',
     title: 'Website Design',
     description: 'Design responsive, user-friendly websites and landing pages with AI tools and modern techniques.',
     tags: 'Web Design · Landing Pages',
+    icon: 'web',
+  },
+  {
+    number: '05',
+    title: 'GMD — Zensik AI Digital Marketing',
+    description: 'AI-powered digital marketing, campaign strategy, content planning, and brand growth services.',
+    tags: 'GMD · AI Marketing · Agency',
+    icon: 'agency',
   },
 ]
 
@@ -754,7 +765,10 @@ function App() {
             <div className="projects-grid">
               {projects.map((project) => (
                 <article className="project-card" key={project.number}>
-                  <span className="project-number">{project.number}</span>
+                  <div className="project-card-top">
+                    <span className="project-number">{project.number}</span>
+                    <Icon name={project.icon} className="project-card-icon" />
+                  </div>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <span className="project-tags">{project.tags}</span>

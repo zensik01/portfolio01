@@ -81,24 +81,35 @@ const projects = [
     title: 'Social media page management',
     description: 'Brand page setup, content scheduling, reels, and audience engagement.',
     tags: ['Social media', 'Content'],
+    icon: 'social',
   },
   {
     number: '02',
     title: 'Meta Ads campaigns',
     description: 'Facebook and Instagram campaign setup, audience targeting, and lead forms.',
     tags: ['Meta Ads', 'Campaigns'],
+    icon: 'ads',
   },
   {
     number: '03',
     title: 'Canva creative design',
     description: 'Social posts, banners, and visual creatives for digital platforms.',
     tags: ['Canva', 'Design'],
+    icon: 'content',
   },
   {
     number: '04',
     title: 'Responsive website design',
     description: 'User-friendly websites and landing pages for desktop and mobile.',
     tags: ['Web design', 'Responsive'],
+    icon: 'web',
+  },
+  {
+    number: '05',
+    title: 'GMD — Zensik AI Digital Marketing',
+    description: 'AI-powered digital marketing, campaign strategy, content planning, and brand growth services.',
+    tags: ['GMD', 'AI Marketing', 'Agency'],
+    icon: 'agency',
   },
 ]
 
@@ -393,7 +404,10 @@ function Portfolio() {
             <div className="portfolio-project-grid">
               {projects.map((project) => (
                 <article className="portfolio-project-card" key={project.number}>
-                  <div className="portfolio-project-top"><span>{project.number}</span><Arrow diagonal /></div>
+                  <div className="portfolio-project-top">
+                    <span>{project.number}</span>
+                    <SkillIcon name={project.icon} />
+                  </div>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <div className="portfolio-project-tags">
