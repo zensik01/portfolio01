@@ -25,8 +25,8 @@ const services = [
   {
     number: '04',
     icon: 'ads',
-    title: 'Meta Ads',
-    description: 'Create and manage targeted advertising campaigns on Meta platforms.',
+    title: 'Meta Ads & Google Ads',
+    description: 'Create and manage targeted advertising campaigns across Meta platforms and Google.',
   },
   {
     number: '05',
