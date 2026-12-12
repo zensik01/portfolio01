@@ -101,9 +101,9 @@ const projects = [
   },
   {
     number: '02',
-    title: 'Meta Ads Campaigns',
-    description: 'Set up Facebook and Instagram campaigns with custom audience targeting, paid ads, and lead generation forms.',
-    tags: 'Meta Ads · Audience Targeting',
+    title: 'Meta Ads & Google Ads Campaigns',
+    description: 'Set up Meta and Google ad campaigns with custom audience targeting, search campaigns, paid ads, and lead generation.',
+    tags: 'Meta Ads · Google Ads · Lead Generation',
     icon: 'ads',
   },
   {
