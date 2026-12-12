@@ -34,6 +34,18 @@ const services = [
     title: 'Zensik AI Digital Marketing Services/Agency',
     description: 'Plan and deliver AI-powered digital marketing services for brand growth.',
   },
+  {
+    number: '06',
+    icon: 'social',
+    title: 'Social Media Ads',
+    description: 'Create and manage Facebook and Instagram ad campaigns for reach and leads.',
+  },
+  {
+    number: '07',
+    icon: 'gmb',
+    title: 'Google Business Profile (GMB)',
+    description: 'Set up and optimize your Google Business Profile for local visibility and reviews.',
+  },
 ]
 
 const skillGroups = [
@@ -43,6 +55,7 @@ const skillGroups = [
       'AI-powered marketing with ChatGPT and modern AI tools',
       'Zensik AI Digital Marketing Services/Agency',
       'Social Media Ads',
+      'Google Business Profile (GMB)',
       'Social media management for Facebook, Instagram, and YouTube',
       'Meta and Google Ads, audience targeting, campaigns, and lead forms',
       'Canva design for posts, graphics, banners, and reels',
@@ -220,6 +233,13 @@ function Icon({ name, className = '' }) {
       <>
         <circle cx="12" cy="12" r="9" />
         <path d="M8 16V8l4 5 4-5v8" />
+      </>
+    ),
+    gmb: (
+      <>
+        <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" />
+        <circle cx="12" cy="9" r="2.5" />
+        <path d="M9 15h6" />
       </>
     ),
     office: (
@@ -516,7 +536,7 @@ function App() {
             <p className="hero-description">
               A fresher in digital marketing with a One-Year Diploma in Computer
               Application (ADCA), building practical skills across AI tools, social
-              media, Meta Ads, Canva design, and websites.
+              media, Meta Ads, Google Business Profile (GMB), Canva design, and websites.
             </p>
             <div className="hero-actions">
               <a className="button button--gold" href="#contact">
@@ -654,6 +674,7 @@ function App() {
                       let iconName = 'office'
                       if (/AI|ChatGPT|Zensik/i.test(skill)) iconName = /Zensik/i.test(skill) ? 'agency' : 'ai'
                       if (/social|Meta|Ads|Google/i.test(skill)) iconName = 'ads'
+                      if (/GMB|Google Business/i.test(skill)) iconName = 'gmb'
                       if (/Facebook|Instagram|YouTube|Social media/i.test(skill)) iconName = 'social'
                       if (/Canva|design/i.test(skill)) iconName = 'content'
                       if (/SEO|content creation/i.test(skill)) iconName = 'search'
