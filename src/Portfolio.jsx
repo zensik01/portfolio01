@@ -106,9 +106,9 @@ const projects = [
   },
   {
     number: '05',
-    title: 'GMT — Zensik AI Digital Marketing',
-    description: 'AI-powered digital marketing, campaign strategy, content planning, and brand growth services.',
-    tags: ['GMT', 'AI Marketing', 'Agency'],
+    title: 'GMB — Zensik AI Digital Marketing',
+    description: 'Google Business Profile setup, local visibility, review management, posts, and business growth.',
+    tags: ['GMB', 'Google Business', 'Local Marketing'],
     icon: 'agency',
   },
 ]
