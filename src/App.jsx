@@ -115,9 +115,9 @@ const projects = [
   },
   {
     number: '05',
-    title: 'GMD — Zensik AI Digital Marketing',
+    title: 'GMT — Zensik AI Digital Marketing',
     description: 'AI-powered digital marketing, campaign strategy, content planning, and brand growth services.',
-    tags: 'GMD · AI Marketing · Agency',
+    tags: 'GMT · AI Marketing · Agency',
     icon: 'agency',
   },
 ]
