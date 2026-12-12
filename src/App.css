@@ -3631,7 +3631,7 @@ body {
 .dart {
   opacity: 1;
   filter: drop-shadow(0 0 7px rgb(255 215 106 / 52%)) drop-shadow(7px 11px 5px rgb(0 0 0 / 64%));
-  animation-duration: 2.4s;
+  animation-duration: 9.6s;
   animation-timing-function: cubic-bezier(.18, .78, .22, 1);
   animation-iteration-count: infinite;
   animation-fill-mode: both;
@@ -3643,29 +3643,26 @@ body {
 
 .dart--two {
   animation-name: dart-flight-second;
-  animation-delay: .45s;
+  animation-delay: 0s;
 }
 
 .dart--three {
   animation-name: dart-flight-third;
-  animation-delay: .9s;
+  animation-delay: 0s;
 }
 
 .dart--one .dart-trail {
-  animation: dart-trail-first .8s ease-out both;
-  animation-duration: 2.4s;
+  animation: dart-trail-sequence-first 9.6s ease-out both;
   animation-iteration-count: infinite;
 }
 
 .dart--two .dart-trail {
-  animation: dart-trail-first .8s ease-out .45s both;
-  animation-duration: 2.4s;
+  animation: dart-trail-sequence-second 9.6s ease-out both;
   animation-iteration-count: infinite;
 }
 
 .dart--three .dart-trail {
-  animation: dart-trail-first .8s ease-out .9s both;
-  animation-duration: 2.4s;
+  animation: dart-trail-sequence-third 9.6s ease-out both;
   animation-iteration-count: infinite;
 }
 
@@ -3778,71 +3775,62 @@ body {
 }
 
 @keyframes dart-flight-first {
-  0% {
+  0%,
+  12%,
+  100% {
     opacity: 0;
     transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 
-  42% {
+  20% {
     transform: translate3d(var(--dart-mid-x), var(--dart-mid-y), -170px) scale(.62) rotateX(17deg) rotateY(-10deg);
     opacity: 1;
   }
 
-  58%,
+  28%,
   82% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1) rotateX(0) rotateY(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 }
 
 @keyframes dart-flight-second {
-  0% {
+  0%,
+  32%,
+  100% {
     opacity: 0;
     transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 
-  42% {
+  40% {
     transform: translate3d(var(--dart-mid-x), var(--dart-mid-y), -170px) scale(.62) rotateX(17deg) rotateY(-10deg);
     opacity: 1;
   }
 
-  58%,
+  48%,
   82% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1) rotateX(0) rotateY(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 }
 
 @keyframes dart-flight-third {
-  0% {
+  0%,
+  52%,
+  100% {
     opacity: 0;
     transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 
-  42% {
+  60% {
     transform: translate3d(var(--dart-mid-x), var(--dart-mid-y), -170px) scale(.62) rotateX(17deg) rotateY(-10deg);
     opacity: 1;
   }
 
-  58%,
+  68%,
   82% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1) rotateX(0) rotateY(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translate3d(var(--dart-from-x), var(--dart-from-y), -430px) scale(.28) rotateX(32deg) rotateY(-18deg);
   }
 }
 
@@ -3879,6 +3867,27 @@ body {
   15% { opacity: .9; }
   75% { opacity: .18; stroke-dashoffset: 0; }
   to { opacity: 0; stroke-dashoffset: 0; }
+}
+
+@keyframes dart-trail-sequence-first {
+  0%, 12%, 100% { opacity: 0; stroke-dashoffset: 560; }
+  15%, 20% { opacity: .9; }
+  28%, 82% { opacity: .18; stroke-dashoffset: 0; }
+  83%, 99% { opacity: 0; stroke-dashoffset: 0; }
+}
+
+@keyframes dart-trail-sequence-second {
+  0%, 32%, 100% { opacity: 0; stroke-dashoffset: 560; }
+  35%, 40% { opacity: .9; }
+  48%, 82% { opacity: .18; stroke-dashoffset: 0; }
+  83%, 99% { opacity: 0; stroke-dashoffset: 0; }
+}
+
+@keyframes dart-trail-sequence-third {
+  0%, 52%, 100% { opacity: 0; stroke-dashoffset: 560; }
+  55%, 60% { opacity: .9; }
+  68%, 82% { opacity: .18; stroke-dashoffset: 0; }
+  83%, 99% { opacity: 0; stroke-dashoffset: 0; }
 }
 
 @keyframes target-impact-first {
