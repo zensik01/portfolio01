@@ -32,17 +32,16 @@ const services = [
   },
   {
     number: '05',
-    title: 'GMD',
-    description: 'Professional GMD services for clear, consistent, and growth-focused digital marketing.',
-    detail: 'GMD services',
-    icon: 'gmd',
+    title: 'AI digital marketing agency',
+    description: 'Complete AI-powered digital marketing strategy, content, and brand growth services.',
+    detail: 'Zensik services',
+    icon: 'agency',
   },
 ]
 
 const skills = [
   { name: 'AI tools and ChatGPT', icon: 'ai' },
   { name: 'Zensik AI Digital Marketing Services/Agency', icon: 'agency' },
-  { name: 'GMD', icon: 'gmd' },
   { name: 'Social Media Ads', icon: 'ads' },
   { name: 'Social media management', icon: 'social' },
   { name: 'Meta and Google Ads', icon: 'ads' },
@@ -175,13 +174,6 @@ function SkillIcon({ name }) {
       <>
         <rect x="3" y="3" width="18" height="18" rx="2" />
         <path d="M3 9h18M9 3v18M9 15h12" />
-      </>
-    ),
-    gmd: (
-      <>
-        <circle cx="12" cy="12" r="9" />
-        <path d="M7.5 16V8h3.7c2.2 0 3.8 1.4 3.8 3.4 0 1.9-1.4 3.3-3.5 3.3H9.2" />
-        <path d="M14.8 14.7l2.2-4.7 2.2 4.7M15.4 13.4h3" />
       </>
     ),
   }
